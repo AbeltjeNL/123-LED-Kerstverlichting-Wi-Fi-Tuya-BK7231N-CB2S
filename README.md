@@ -26,7 +26,7 @@ I:     --------+        +--------------------
 
 - Connect the external 3V3 power source
 - Connect the UART adapter to a USB port on your system (make sure the correct drivers are installed) ;)
-- Compile your ESPHome configuration to create an .rbl file. Download this file to your Downloads folder.
+- Compile your ESPHome configuration to create an .u2f file. Download this file to your Downloads folder.
 
 > [!NOTE]
 > Use one of the flash tools from the link below. I used macOS. Unfortunately, it didn't work with Windows.
