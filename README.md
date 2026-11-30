@@ -52,5 +52,6 @@ I:     --------+        +--------------------
 - Enjoy! :)
 
 > [!NOTE]
-Write basic ESPHome yaml configuration and include LT-Hbridge component @AbeltjeNL!
+If you want to use both PWM channels without flickering don't use the ESPHome hbridghe component but instead use the
+> [LT-Hbridge](https://github.com/AbeltjeNL/lt-hbridge) component.
 
